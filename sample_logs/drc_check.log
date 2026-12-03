@@ -1,0 +1,4 @@
+2025-11-03 11:30:00 [INFO] drc: Starting design rule check
+2025-11-03 11:30:20 [WARNING] drc: Minimum spacing close to limit in block B2
+2025-11-03 11:31:02 [ERROR] drc: Minimum width violation in block B4
+2025-11-03 11:31:30 [INFO] drc: Check complete

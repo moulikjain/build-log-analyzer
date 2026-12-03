@@ -1,0 +1,7 @@
+2025-11-03 10:02:00 [INFO] sim: Loading testbench tb_memory_top
+2025-11-03 10:02:05 [INFO] sim: Running 120 test cases
+2025-11-03 10:03:12 [WARNING] sim: Test case 44 took longer than expected
+2025-11-03 10:04:40 [ERROR] sim: Assertion failed in test case 57
+2025-11-03 10:05:10 [ERROR] sim: Assertion failed in test case 81
+2025-11-03 10:05:55 [FATAL] sim: Out of memory while loading waveform data
+2025-11-03 10:05:56 [INFO] sim: Simulation aborted

@@ -1,0 +1,9 @@
+2025-11-03 09:15:01 [INFO] synth: Starting synthesis for module cache_ctrl
+2025-11-03 09:15:03 [INFO] synth: Reading constraints file cache_ctrl.sdc
+2025-11-03 09:15:10 [WARNING] synth: Unconstrained port found: test_mode
+2025-11-03 09:15:42 [ERROR] synth: Timing violation on path clk_a -> reg_7
+2025-11-03 09:15:43 [ERROR] synth: Timing violation on path clk_a -> reg_9
+2025-11-03 09:16:20 [WARNING] synth: Unconstrained port found: scan_en
+2025-11-03 09:16:55 [ERROR] synth: Timing violation on path clk_a -> reg_7
+2025-11-03 09:17:30 [INFO] synth: Synthesis finished with 3 errors
+this line is not in the standard log format
